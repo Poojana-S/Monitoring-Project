@@ -1,0 +1,5 @@
+node_modules/
+mern-app/frontend/dist/
+.env
+*.log
+.DS_Store
